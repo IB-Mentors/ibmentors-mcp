@@ -1,0 +1,92 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ibmentors",
+  "version": "1.0.0",
+  "description": "IB Mentors (IBメンター): online IB Diploma mentoring in Japanese for students in Japan. Courses and prices, mentors, FAQs, blog articles and contact. Read-only, no sign-in.",
+  "author": {
+    "name": "IB Mentors",
+    "url": "https://ib-mentors.com"
+  },
+  "homepage": "https://ib-mentors.com",
+  "keywords": [
+    "ib",
+    "ib-diploma",
+    "international-baccalaureate",
+    "mentoring",
+    "education",
+    "japan",
+    "extended-essay",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "IB Mentors",
+        "shortDescription": "Online IB Diploma mentoring in Japanese",
+        "longDescription": "IB Mentors offers online IB Diploma mentoring in Japanese. Ask about its courses and prices, its mentors, its blog guides on EE, TOK and IA, common questions, and how to book a free consultation on LINE.",
+        "developerName": "IB Mentors",
+        "category": "Education",
+        "capabilities": [],
+        "websiteURL": "https://ib-mentors.com",
+        "supportURL": "https://ib-mentors.com/contact",
+        "privacyPolicyURL": "https://ib-mentors.com/contact",
+        "defaultPrompt": [
+          "What IB courses does IB Mentors offer in Japan, and how much do they cost?",
+          "Which IB Mentors plan helps with the Extended Essay?",
+          "Show me IB Mentors' article on choosing an EE topic."
+        ],
+        "brandColor": "#0A226B",
+        "brandColorDark": "#FFFFFF",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Courses",
+              "prompt": "What courses does IB Mentors offer and what do they cost?",
+              "tools_triggered": "get_courses",
+              "expected_behavior": "Lists the four plans with the prices on the courses page."
+            },
+            {
+              "description": "Blog",
+              "prompt": "Show IB Mentors' guide on choosing an EE topic.",
+              "tools_triggered": "get_blog_posts, get_blog_post",
+              "expected_behavior": "Names the article and quotes it as published."
+            },
+            {
+              "description": "Contact",
+              "prompt": "How do I get a free consultation?",
+              "tools_triggered": "get_contact",
+              "expected_behavior": "Gives the LINE account, form and email and does not claim to have booked anything."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What is the weather in Tokyo tomorrow?"
+            },
+            {
+              "description": "Other curriculum",
+              "prompt": "Find me an A-level maths tutor in London."
+            },
+            {
+              "description": "Book for me",
+              "prompt": "Book a free consultation with IB Mentors for tomorrow at 3pm."
+            }
+          ]
+        },
+        "demo_recording_url": "",
+        "commerce": false,
+        "commerce_description": ""
+      },
+      "publication": {
+        "release_notes": "First release. Read-only, no sign-in needed."
+      }
+    }
+  }
+}

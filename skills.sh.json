@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "IB Mentors",
+      "description": "Find out about IB Mentors (IBメンター), an online IB Diploma mentoring service in Japanese for students in Japan. Use when someone asks about IB tutoring or mentoring in Japan, EE, IA or TOK support, IB s",
+      "skills": [
+        "ibmentors"
+      ]
+    }
+  ]
+}

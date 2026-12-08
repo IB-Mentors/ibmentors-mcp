@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ibmentors": {
+      "type": "http",
+      "url": "https://ib-mentors.com/api/mcp"
+    }
+  }
+}

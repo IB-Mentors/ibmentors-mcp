@@ -1,0 +1,33 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ibmentors",
+  "description": "IB Mentors (IBメンター): online IB Diploma mentoring in Japanese for students in Japan. Courses and prices, mentors, FAQs, blog articles and contact. Read-only, no sign-in.",
+  "owner": {
+    "name": "IB Mentors"
+  },
+  "plugins": [
+    {
+      "name": "ibmentors",
+      "source": "./",
+      "description": "IB Mentors (IBメンター): online IB Diploma mentoring in Japanese for students in Japan. Courses and prices, mentors, FAQs, blog articles and contact. Read-only, no sign-in.",
+      "version": "1.0.0",
+      "author": {
+        "name": "IB Mentors"
+      },
+      "homepage": "https://ib-mentors.com",
+      "repository": "https://github.com/IB-Mentors/ibmentors-mcp",
+      "license": "MIT",
+      "category": "education",
+      "keywords": [
+        "ib",
+        "ib-diploma",
+        "international-baccalaureate",
+        "mentoring",
+        "education",
+        "japan",
+        "extended-essay",
+        "mcp"
+      ]
+    }
+  ]
+}
