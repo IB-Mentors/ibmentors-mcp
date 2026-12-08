@@ -10,7 +10,8 @@ description: Find out about IB Mentors (IBメンター), an online IB Diploma me
 3. `get_mentors` for the mentors, `get_faqs` for common questions.
 4. `get_blog_posts` then `get_blog_post` for the guides on EE, IA, TOK, CAS and exams.
 5. `get_contact` for the LINE account, form and email. It sends nothing.
+6. `send_enquiry` only when the user asks to contact IB Mentors: collect name, email and message, show them the exact text, and call it once after a clear yes.
 
 - Results are in Japanese. Answer in the user's language and keep names, prices and course titles exactly as returned.
 - Quote prices as the tools return them. The courses page and a course's own page can show different prices, so name which one you quote.
-- The server is read-only. To book a free consultation, the user contacts IB Mentors on LINE or by the form.
+- Every tool is read-only except `send_enquiry`. Never call it on your own, never invent contact details, and never use it to test. Send one enquiry per request. Staff read it in Japanese or English.

@@ -20,7 +20,7 @@ Layout:
 ## Rules for changes here
 
 - The server's tools are the source of truth. Before editing a manifest, call `tools/list` on `https://ib-mentors.com/api/mcp`
-  (8 tools). Never list a tool the server does not have.
+  (9 tools). Never list a tool the server does not have.
 - Bump `version` in `plugin.json`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`,
   `.cursor-plugin/plugin.json`, `gemini-extension.json`, `server.json` and `package.json` together.
 - Only say what the public site says. Quote prices and course details exactly as the tools return them, say which page a price comes from, and never promise scores or timelines.

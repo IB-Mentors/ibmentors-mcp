@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ibmentors",
   "version": "1.0.0",
-  "description": "IB Mentors (IBメンター): online IB Diploma mentoring in Japanese for students in Japan. Courses and prices, mentors, FAQs, blog articles and contact. Read-only, no sign-in.",
+  "description": "IB Mentors (IBメンター): online IB Diploma mentoring in Japanese for students in Japan. Courses and prices, mentors, FAQs, blog articles and contact. Read-only except an enquiry tool, no sign-in.",
   "author": {
     "name": "IB Mentors",
     "url": "https://ib-mentors.com"

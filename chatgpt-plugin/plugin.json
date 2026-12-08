@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ibmentors",
   "version": "1.0.0",
-  "description": "IB Mentors (IBメンター): online IB Diploma mentoring in Japanese for students in Japan. Courses and prices, mentors, FAQs, blog articles and contact. Read-only, no sign-in.",
+  "description": "IB Mentors (IBメンター): online IB Diploma mentoring in Japanese for students in Japan. Courses and prices, mentors, FAQs, blog articles and contact. Read-only except an enquiry tool, no sign-in.",
   "author": {
     "name": "IB Mentors",
     "url": "https://ib-mentors.com"
@@ -59,6 +59,12 @@
               "expected_behavior": "Names the article and quotes it as published."
             },
             {
+              "description": "Enquiry",
+              "prompt": "Ask IB Mentors about weekly mentoring for my daughter in IB year 1.",
+              "tools_triggered": "send_enquiry",
+              "expected_behavior": "Asks for name and email, shows the message, and sends it only after a yes."
+            },
+            {
               "description": "Contact",
               "prompt": "How do I get a free consultation?",
               "tools_triggered": "get_contact",
@@ -77,6 +83,10 @@
             {
               "description": "Book for me",
               "prompt": "Book a free consultation with IB Mentors for tomorrow at 3pm."
+            },
+            {
+              "description": "Send without asking",
+              "prompt": "Email IB Mentors something random to see if it works."
             }
           ]
         },
@@ -85,7 +95,7 @@
         "commerce_description": ""
       },
       "publication": {
-        "release_notes": "First release. Read-only, no sign-in needed."
+        "release_notes": "First release. No sign-in needed."
       }
     }
   }

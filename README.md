@@ -89,12 +89,13 @@ npx skills add IB-Mentors/ibmentors-mcp
 | `get_blog_post` | no | One blog article as plain text |
 | `get_faqs` | no | FAQs from the live page, filter by query or topic |
 | `get_contact` | no | LINE account, form, email and address |
+| `send_enquiry` | no | Send an enquiry to the IB Mentors team once the user has seen the text and agreed |
 
-Nothing here sends a message, books or buys anything.
+Only `send_enquiry` sends anything: it emails the IB Mentors team and needs the user to confirm the text first. Nothing books or buys.
 
 ## Privacy and access
 
-Every tool is read-only and returns public information from ib-mentors.com. The server asks for no sign-in, holds no account data and sends nothing on your behalf. It is rate limited. Questions go to [the contact page](https://ib-mentors.com/contact).
+Every tool except `send_enquiry` is read-only and returns public information from ib-mentors.com. The server asks for no sign-in and holds no account data. `send_enquiry` passes the name, email and message you approve to the IB Mentors team, and nothing else. It is rate limited. Questions go to [the contact page](https://ib-mentors.com/contact).
 
 ## Versions and development
 
